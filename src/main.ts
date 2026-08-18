@@ -27,7 +27,7 @@ const PROCESS_ICONS = [iconChat, iconDocument, iconTool, iconTruck]
 const WHATSAPP_NUMBER = '212662383537'
 const PHONE_DISPLAY = '+212 662-383537'
 const PHONE_TEL = '+212662383537'
-const EMAIL_ADDRESS = 'contact@pierre-ayoub.ma'
+const EMAIL_ADDRESS = 'contact@pierre-ourika.ma'
 const INSTAGRAM_URL = 'https://www.instagram.com/pierres.ourika'
 
 let currentLang: Lang = getInitialLang()
@@ -67,7 +67,7 @@ function render() {
       <div class="header-inner">
         <a href="#top" class="brand" data-scroll>
           <span class="brand-mark">${iconDiamond}</span>
-          <span class="brand-name">PIERRE <em>D'AYOUB</em></span>
+          <span class="brand-name">PIERRE <em>OURIKA</em></span>
         </a>
         <nav class="main-nav" aria-label="Main">${renderNav()}</nav>
         <div class="header-actions">
@@ -290,7 +290,7 @@ function render() {
       <div class="footer-inner">
         <div class="footer-brand">
           <span class="brand-mark">${iconDiamond}</span>
-          <span class="brand-name">PIERRE <em>D'AYOUB</em></span>
+          <span class="brand-name">PIERRE <em>OURIKA</em></span>
         </div>
         <p class="footer-tagline">${d.footer.tagline}</p>
         <nav class="footer-nav" aria-label="Footer">${renderNav()}</nav>
@@ -298,7 +298,7 @@ function render() {
           <a class="icon-btn" href="${INSTAGRAM_URL}" target="_blank" rel="noopener" aria-label="Instagram">${iconInstagram}</a>
           <a class="icon-btn" href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(d.whatsapp.message)}" target="_blank" rel="noopener" aria-label="${d.whatsapp.aria}">${iconWhatsapp}</a>
         </div>
-        <p class="footer-rights">&copy; ${new Date().getFullYear()} Pierre d'Ayoub — ${d.footer.rights}</p>
+        <p class="footer-rights">&copy; ${new Date().getFullYear()} Pierre Ourika — ${d.footer.rights}</p>
       </div>
     </footer>
 

@@ -1,6 +1,6 @@
 export type Theme = 'light' | 'dark'
 
-const STORAGE_KEY = 'ayoub-pierres-theme'
+const STORAGE_KEY = 'pierre-ourika-theme'
 
 export function getEffectiveTheme(): Theme {
   const stored = localStorage.getItem(STORAGE_KEY)

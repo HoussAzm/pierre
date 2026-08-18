@@ -53,7 +53,7 @@ export interface Dict {
 export const dictionaries: Record<Lang, Dict> = {
   fr: {
     meta: {
-      title: "Pierre d'Ayoub — L'art de la pierre naturelle",
+      title: "Pierre Ourika — L'art de la pierre naturelle",
       description: 'Taille, pose et fourniture de pierres naturelles : marbre, granit, travertin, onyx et plus.',
     },
     nav: { home: 'Accueil', stones: 'Nos pierres', services: 'Services', gallery: 'Réalisations', about: 'À propos', contact: 'Contact', cta: 'Demander un devis' },
@@ -165,7 +165,7 @@ export const dictionaries: Record<Lang, Dict> = {
   },
   en: {
     meta: {
-      title: "Pierre d'Ayoub — The art of natural stone",
+      title: 'Pierre Ourika — The art of natural stone',
       description: 'Cutting, installation and supply of natural stone: marble, granite, travertine, onyx and more.',
     },
     nav: { home: 'Home', stones: 'Our stones', services: 'Services', gallery: 'Projects', about: 'About', contact: 'Contact', cta: 'Get a quote' },
@@ -277,7 +277,7 @@ export const dictionaries: Record<Lang, Dict> = {
   },
   ar: {
     meta: {
-      title: 'حجر أيوب — فن الحجر الطبيعي',
+      title: 'حجر أوريكا — فن الحجر الطبيعي',
       description: 'قص وتركيب وتوريد الحجارة الطبيعية: رخام، جرانيت، ترافرتين، أونيكس والمزيد.',
     },
     nav: { home: 'الرئيسية', stones: 'حجارتنا', services: 'خدماتنا', gallery: 'إنجازاتنا', about: 'من نحن', contact: 'اتصل بنا', cta: 'اطلب عرض سعر' },
@@ -389,7 +389,7 @@ export const dictionaries: Record<Lang, Dict> = {
   },
   es: {
     meta: {
-      title: "Pierre d'Ayoub — El arte de la piedra natural",
+      title: 'Pierre Ourika — El arte de la piedra natural',
       description: 'Corte, colocación y suministro de piedras naturales: mármol, granito, travertino, ónix y más.',
     },
     nav: { home: 'Inicio', stones: 'Nuestras piedras', services: 'Servicios', gallery: 'Proyectos', about: 'Nosotros', contact: 'Contacto', cta: 'Solicitar presupuesto' },
@@ -501,7 +501,7 @@ export const dictionaries: Record<Lang, Dict> = {
   },
 }
 
-const STORAGE_KEY = 'ayoub-pierres-lang'
+const STORAGE_KEY = 'pierre-ourika-lang'
 
 export function getInitialLang(): Lang {
   const stored = localStorage.getItem(STORAGE_KEY)
